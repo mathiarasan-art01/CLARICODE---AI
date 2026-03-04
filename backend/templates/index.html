@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLARICODE AI Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+
+<div class="bg-animation"></div>
+
+<div class="main-header">
+     CLARICODE
+</div>
+
+<div class="container">
+
+    <!-- ANALYSIS CODE TITLE -->
+    <div class="title-bar">
+        💻 Analysis Code
+    </div>
+
+    <!-- CODE SECTION -->
+    <div class="code-section">
+
+        <!-- TEXTAREA WRAPPER -->
+        <div class="textarea-wrapper">
+
+            <textarea id="codeInput" placeholder="Paste your code here..."></textarea>
+
+            <!-- FLOATING ACTION BUTTONS -->
+            <div class="floating-actions">
+
+                <label class="upload-icon">
+                    +
+                    <input type="file" id="fileUpload" multiple>
+                </label>
+
+                <button class="send-btn" onclick="analyzeCode()">Send</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- AI CODE RESPONSE -->
+    <div class="response-section">
+        <h3>AI Code Response</h3>
+        <div id="codeResponse" class="response-box"></div>
+    </div>
+
+    <!-- ASK AI TITLE -->
+    <div class="title-bar">
+        💬 Ask AI
+    </div>
+
+    <!-- CHAT SECTION -->
+<div class="chat-section">
+    
+    <div class="chat-wrapper">
+        <input type="text" 
+               id="chatInput"
+               placeholder="Ask anything..."
+               onkeypress="handleChat(event)">
+
+        <!-- NEW SEND BUTTON -->
+        <button class="chat-send-btn" onclick="sendChat()">&#10148;</button>
+    </div>
+
+    <div id="chatResponse" class="response-box"></div>
+</div>
+
+<script src="static/script.js"></script>
+</body>
+</html>
