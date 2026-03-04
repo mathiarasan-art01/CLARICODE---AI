@@ -94,7 +94,7 @@ CLARICODE/
 
 **⚙️ Installation & Setup**
 1️⃣ Clone Repository
-git clone https://github.com/yourusername/ClariCode-AI.git
+git clone https://github.com/mathiarasan-art01/ClariCode-AI.git
 cd ClariCode-AI
 2️⃣ Install Dependencies
 pip install -r requirements.txt
@@ -143,7 +143,7 @@ Build strong logical foundations
 
 **👨‍💻 Team**
 
-Team Name: [Your Team Name]
+Team Name: TECH UNSTOPPIE
 Project: ClariCode – AI Coding Mentor
 
 **🏆 Hackathon Submission**
@@ -161,5 +161,6 @@ Project: ClariCode – AI Coding Mentor
 This project is developed for academic and hackathon purposes.
 
 **💬 Final Statement**
+
 
 ClariCode doesn’t just fix errors — it builds clarity in coding.
