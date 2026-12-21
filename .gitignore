@@ -1,3 +1,13 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+backend/.env
 
 # Python generated files
 __pycache__/
